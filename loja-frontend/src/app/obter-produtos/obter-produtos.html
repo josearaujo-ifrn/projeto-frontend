@@ -1,0 +1,10 @@
+@for (produto of produtos(); track produto.id) {
+    <div>
+        <p><img [src]="produto.foto" alt="foto do produto {{produto.nome}}"></p>
+        <p>ID: {{produto.id}}</p>
+        <p>{{produto.marca}} - <a [routerLink]="'/produtos/'+ produto.id">{{produto.nome}}</a> </p>
+        <p>Preço: {{produto.preco}}</p>
+    </div>
+}
+<!-- no routerlink eu tentei fazer /produtos/produto.id, mas nao funciona de jeito algum
+tive que juntar os dois pra funcionar: "'/produtos/'+ produto.id" -->
